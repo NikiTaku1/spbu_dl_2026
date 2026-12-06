@@ -439,7 +439,7 @@ class DecoderBlock(nn.Module):
 
 
 class ScratchUNet(nn.Module):
-    """Residual U-Net with ASPP bottleneck, trained from random initialization."""
+    """Residual U-Net inspired model with ASPP bottleneck, trained from random initialization."""
 
     def __init__(self, num_classes=NUM_CLASSES):
         super().__init__()
