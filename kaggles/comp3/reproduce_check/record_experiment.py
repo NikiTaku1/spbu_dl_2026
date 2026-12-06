@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Collect a privacy-conscious project/environment snapshot without running training.
+"""Collect a project/environment snapshot without running training.
 
 Example:
-  python record_experiment.py --source "comp3_custom(2).py" --workdir ./art_work
+  python record_experiment.py --source "comp3_custom.py" --workdir ./art_work
 
 Writes workdir/experiment_record.json. This script does NOT import the training
 script, launch it, train a model, run inference, or execute shell commands.
