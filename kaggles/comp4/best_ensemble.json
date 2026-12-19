@@ -1,0 +1,40 @@
+{
+  "name": "greedy_logits",
+  "type": "greedy_logits",
+  "validation_map3": 0.8564870660769333,
+  "models": [
+    "qwen_small",
+    "qwen_medium",
+    "qwen_deep",
+    "qwen_wide",
+    "qwen_bottleneck",
+    "ovis_small",
+    "ovis_medium",
+    "ovis_deep",
+    "ovis_wide",
+    "ovis_bottleneck",
+    "qwen_ovis_small",
+    "qwen_ovis_medium",
+    "qwen_ovis_deep",
+    "qwen_ovis_wide",
+    "qwen_ovis_bottleneck"
+  ],
+  "weights": [
+    0.17391304671764374,
+    0.08695652335882187,
+    0.014492753893136978,
+    0.07246376574039459,
+    0.08695652335882187,
+    0.0,
+    0.0,
+    0.15942029654979706,
+    0.043478261679410934,
+    0.014492753893136978,
+    0.1304347813129425,
+    0.07246376574039459,
+    0.0,
+    0.14492753148078918,
+    0.0
+  ],
+  "mask": null
+}
